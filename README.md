@@ -1,5 +1,5 @@
-# Owon SPE, SPM, and P4000 series PSU Python control library
-This library works with the Owon SPE6103, SPE3103, SPM series, and P4000 series (P4603 and P4305) power supplies.
+# Owon SPE, SPM, SPS, and P4000 series PSU Python control library
+This library works with the Owon SPE6103, SPE3103, SPM series, SPS3081, and P4000 series (P4603 and P4305) power supplies.
 Kiprim devices "DC310S" and "DC605S" are also supported.
 
 ## Installation
